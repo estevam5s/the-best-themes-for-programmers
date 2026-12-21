@@ -1,0 +1,674 @@
+{
+  "name": "the-best-themes-for-programmers",
+  "displayName": "The Best Themes for programmers",
+  "publisher": "EstevamSouza",
+  "author": {
+    "name": "Estevam Souza",
+    "email": "estevamsouzalaureth@gmail.com",
+    "url": "https://github.com/estevam5s"
+  },
+  "icon": "Final_VSC_Themes-1.webp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/estevam5s/the-best-themes-for-programmers.git"
+  },
+  "homepage": "https://github.com/estevam5s/the-best-themes-for-programmers#readme",
+  "bugs": {
+    "url": "https://github.com/estevam5s/the-best-themes-for-programmers/issues"
+  },
+  "sponsor": {
+    "url": "https://github.com/sponsors/estevam5s"
+  },
+  "description": "🎨🚀 A never seen collection of 165 hand crafted themes no where to be found on Internet 💻",
+  "version": "1.1.1",
+  "engines": {
+    "vscode": "^1.20.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Best Themes - Ayu Darkvenom",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - Ayu Darkvenom.json"
+      },
+      {
+        "label": "Best Themes - Blueberry Banana",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - Blueberry Banana.json"
+      },
+      {
+        "label": "Best Themes - morgan code",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - morgan.codes-color-theme.json"
+      },
+      {
+        "label": "Best Themes - Brogrammer",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - Brogrammer.json"
+      },
+      {
+        "label": "Best Themes - Calm Darkvenom",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - Calm Darkvenom.json"
+      },
+      {
+        "label": "Best Themes - Catppuccin",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - Catppuccin.json"
+      },
+      {
+        "label": "Best Themes - Darcula",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - Darcula.json"
+      },
+      {
+        "label": "Best Themes - Darcula Darker",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - Darcula Darker.json"
+      },
+      {
+        "label": "Best Themes - Dark Phoenix",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - Dark Phoenix.json"
+      },
+      {
+        "label": "Best Themes - Darwin",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - Darwin.json"
+      },
+      {
+        "label": "Best Themes - Dracula Redefined",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - Dracula Redefined.json"
+      },
+      {
+        "label": "Best Themes - Dracula Redefined No Italic",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - Dracula Redefined No Italic.json"
+      },
+      {
+        "label": "Best Themes - Gruvbox Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - Gruvbox Dark.json"
+      },
+      {
+        "label": "Best Themes - Gruvbox Material Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - Gruvbox Material Dark.json"
+      },
+      {
+        "label": "Best Themes - Gruvbox Concoctis Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - Gruvbox Concoctis Dark.json"
+      },
+      {
+        "label": "Best Themes - Gruvbox NvChad",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - Gruvbox NvChad.json"
+      },
+      {
+        "label": "Best Themes - Horizon",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - Horizon.json"
+      },
+      {
+        "label": "Best Themes - Karma",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - Karma.json"
+      },
+      {
+        "label": "Best Themes - Laserwave",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - Laserwave.json"
+      },
+      {
+        "label": "Best Themes - Laserwave Italic",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - Laserwave Italic.json"
+      },
+      {
+        "label": "Best Themes - Material Black No Italic",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - Material Black No Italic.json"
+      },
+      {
+        "label": "Best Themes - Material Black Italic",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - Material Black Italic.json"
+      },
+      {
+        "label": "Best Themes - Material High Contrast No Italic",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - Material High Contrast No Italic.json"
+      },
+      {
+        "label": "Best Themes - Material High Contrast Italic",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - Material High Contrast Italic.json"
+      },
+      {
+        "label": "Best Themes - Material Ocean No Italic",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - Material Ocean No Italic.json"
+      },
+      {
+        "label": "Best Themes - Material Ocean Italic",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - Material Ocean Italic.json"
+      },
+      {
+        "label": "Best Themes - Monokai Awesome",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - Monokai Awesome.json"
+      },
+      {
+        "label": "Best Themes - Monokai Black",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - Monokai Black.json"
+      },
+      {
+        "label": "Best Themes - Monokai Night Time Italic",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - Monokai Night Time Italic.json"
+      },
+      {
+        "label": "Best Themes - Monokai Night Time No Italic",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - Monokai Night Time No Italic.json"
+      },
+      {
+        "label": "Best Themes - Monokai Pirokai Arctic Frost",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - Monokai Pirokai Arctic Frost.json"
+      },
+      {
+        "label": "Best Themes - Monokai Pirokai Beach Sunset",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - Monokai Pirokai Beach Sunset.json"
+      },
+      {
+        "label": "Best Themes - Monokai Winter Night",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - Monokai Winter Night.json"
+      },
+      {
+        "label": "Best Themes - Mystic Cyan",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - Mystic Cyan.json"
+      },
+      {
+        "label": "Best Themes - Neon City Darkvenom",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - Neon City Darkvenom.json"
+      },
+      {
+        "label": "Best Themes - Night Owl",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - Night Owl.json"
+      },
+      {
+        "label": "Best Themes - Night Owl No Italic",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - Night Owl No Italic.json"
+      },
+      {
+        "label": "Best Themes - Nord Cold",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - Nord Cold.json"
+      },
+      {
+        "label": "Best Themes - Nord Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - Nord Dark.json"
+      },
+      {
+        "label": "Best Themes - Ocean Night",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - Ocean Night.json"
+      },
+      {
+        "label": "Best Themes - One Dark Pro",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - One Dark Pro.json"
+      },
+      {
+        "label": "Best Themes - One Dark Pro No Italic",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - One Dark Pro No Italic.json"
+      },
+      {
+        "label": "Best Themes - One Monokai",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - One Monokai.json"
+      },
+      {
+        "label": "Best Themes - One Monokai Darker",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - One Monokai Darker.json"
+      },
+      {
+        "label": "Best Themes - Outrun Space",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - Outrun Space.json"
+      },
+      {
+        "label": "Best Themes - Panda Syntax",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - Panda Syntax.json"
+      },
+      {
+        "label": "Best Themes - Pink Panther",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - Pink Panther.json"
+      },
+      {
+        "label": "Best Themes - Sia Synthwave",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - Sia Synthwave.json"
+      },
+      {
+        "label": "Best Themes - Slime",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - Slime.json"
+      },
+      {
+        "label": "Best Themes - Snazzy",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - Snazzy.json"
+      },
+      {
+        "label": "Best Themes - Synthwave Black(No Neon)",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - Synthwave Black(No Neon).json"
+      },
+      {
+        "label": "Best Themes - Xcode Catalina",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - Xcode Catalina.json"
+      },
+      {
+        "label": "Best Themes - Xcode Catalina Bold",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - Xcode Catalina Bold.json"
+      },
+      {
+        "label": "Best Themes - Xcode Fusion",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - Xcode Fusion.json"
+      },
+      {
+        "label": "Android Studio (Darcula) Android Studio Darcula Color Theme",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - android-studio darcula-color-theme.json"
+      },
+      {
+        "label": "Best Themes - Slack Aubergine Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - aubergine-dark.json"
+      },
+      {
+        "label": "Best Themes - Slack Aubergine New",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - aubergine-new.json"
+      },
+      {
+        "label": "Best Themes - Slack aubergine",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - aubergine.json"
+      },
+      {
+        "label": "Slack Choco Mint",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - choco-mint.json"
+      },
+      {
+        "label": "Copilot Theme Copilot Theme Color Theme",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - Copilot Theme-color-theme.json"
+      },
+      {
+        "label": "Dracula Darcula Pycharm Dark Gui Color Theme",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - darcula-pycharm-dark-gui-color-theme.json"
+      },
+      {
+        "label": "Dracula Darcula Pycharm Light Gui Color Theme",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - darcula-pycharm-light-gui-color-theme.json"
+      },
+      {
+        "label": "Slack Dark Mode",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - dark-mode.json"
+      },
+      {
+        "label": "Halcyon Halcyon Color Theme",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - halcyon-color-theme.json"
+      },
+      {
+        "label": "Intellij Light Color Theme",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - intellij-light-color-theme.json"
+      },
+      {
+        "label": "Slack Monument",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - monument.json"
+      },
+      {
+        "label": "Nano Themes",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - Nano-Themes.json"
+      },
+      {
+        "label": "Best Themes - NetBeansLight",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - NetBeansLight.json"
+      },
+      {
+        "label": "Slack Ochin",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - ochin.json"
+      },
+      {
+        "label": "Slack Slack Protanopia Deuteranopia",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - protanopia-deuteranopia.json"
+      },
+      {
+        "label": "Slack Tritanopia",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - tritanopia.json"
+      },
+      {
+        "label": "Slack Work Hard",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - work-hard.json"
+      },
+      {
+        "label": "Andromeda Bordered",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - Andromeda-color-theme-bordered.json"
+      },
+      {
+        "label": "Andromeda",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - Andromeda-color-theme.json"
+      },
+      {
+        "label": "Best Themes - Andromeda",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - Andromeda-colorizer.json"
+      },
+      {
+        "label": "Andromeda Italic Bordered",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - Andromeda-italic-color-theme-bordered.json"
+      },
+      {
+        "label": "Andromeda Italic",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - Andromeda-italic-color-theme.json"
+      },
+      {
+        "label": "Noctis Azureus",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - azureus.json"
+      },
+      {
+        "label": "Bluloco Light",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - bluloco-light-color-theme.json"
+      },
+      {
+        "label": "Bluloco Light Italic",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - bluloco-light-italic-color-theme.json"
+      },
+      {
+        "label": "Noctis Bordo",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - bordo.json"
+      },
+      {
+        "label": "Chidori",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - Chidori-color-theme.json"
+      },
+      {
+        "label": "Cobalt",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - cobalt2.json"
+      },
+      {
+        "label": "Default (Notepad++)",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - default-dark-color-theme.json"
+      },
+      {
+        "label": "Default Dark (Notepad++)",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - default-dark-color-theme.json"
+      },
+      {
+        "label": "Eclipe Dark Italic",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - eclipse-dark-color-theme.json"
+      },
+      {
+        "label": "Eclipe Light Italic",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - eclipse-light-color-theme.json"
+      },
+      {
+        "label": "Github Plus Light Theme",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - github-plus-theme.json"
+      },
+      {
+        "label": "Noctis Hibernus",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - hibernus.json"
+      },
+      {
+        "label": "Eclipe Dark Color",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - intellij-dark-color-theme.json"
+      },
+      {
+        "label": "Eclipe Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - intellij-eclipse-dark-color-theme.json"
+      },
+      {
+        "label": "Kaolin Light Theme (alt)",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - light-alt-color-theme.json"
+      },
+      {
+        "label": "Kaolin Light Theme",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - light-color-theme.json"
+      },
+      {
+        "label": "Noctis Lilac",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - lilac.json"
+      },
+      {
+        "label": "Noctis Lux",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - lux.json"
+      },
+      {
+        "label": "Noctis Minimus",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - minimus.json"
+      },
+      {
+        "label": "Android Studio (Darcula) Android Studio Darcula Color Theme",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - Naruto Theme-color-theme.json"
+      },
+      {
+        "label": "Night Owl No Italics",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - Night Owl-color-theme-noitalic.json"
+      },
+      {
+        "label": "Night Owl",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - Night Owl-color-theme.json"
+      },
+      {
+        "label": "Night Owl Light",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - Night Owl-Light-color-theme-noitalic.json"
+      },
+      {
+        "label": "Night Owl Light Theme",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - Night Owl-Light-color-theme.json"
+      },
+      {
+        "label": "Noctis",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - noctis.json"
+      },
+      {
+        "label": "Nord",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - nord-color-theme.json"
+      },
+      {
+        "label": "Noctis Obscuro",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - obscuro.json"
+      },
+      {
+        "label": "One Dark Pro",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - OneDark-Pro-darker.json"
+      },
+      {
+        "label": "One Dark Pro Theme",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - OneDark-Pro-flat.json"
+      },
+      {
+        "label": "One Dark Pro theme 2",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - OneDark-Pro-mix.json"
+      },
+      {
+        "label": "One Dark Pro",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - OneDark-Pro.json"
+      },
+      {
+        "label": "OneLight",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - OneLight.json"
+      },
+      {
+        "label": "Outrun Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - outrun-day-color-theme.json"
+      },
+      {
+        "label": "Outrun Contrast",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - outrun-electric-color-theme.json"
+      },
+      {
+        "label": "Outrun Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - outrun-night-color-theme.json"
+      },
+      {
+        "label": "Outrun Contrast",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - outrun-old.json"
+      },
+      {
+        "label": "Rasengan Glacier",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - rasengan-glacier-color-theme.json"
+      },
+      {
+        "label": "Sage Mode",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - Sage Mode-color-theme.json"
+      },
+      {
+        "label": "Noctis Sereno",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - sereno.json"
+      },
+      {
+        "label": "Shades of Purple 2",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - shades-of-purple-color-theme-italic.json"
+      },
+      {
+        "label": "Shades of Purple (Super Dark) · BETA",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - shades-of-purple-color-theme-super-dark.json"
+      },
+      {
+        "label": "The Best - Shades of Purple 2",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - shades-of-purple-color-theme.json"
+      },
+      {
+        "label": "SynthWave 84",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - synthwave-color-theme.json"
+      },
+      {
+        "label": "Tokyo Night",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - tokyo-night-color-theme.json"
+      },
+      {
+        "label": "Tokyo Night Light",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - tokyo-night-light-color-theme.json"
+      },
+      {
+        "label": "Tokyo Night Storm",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - tokyo-night-storm-color-theme.json"
+      },
+      {
+        "label": "Noctis Uva",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - uva.json"
+      },
+      {
+        "label": "Noctis Viola",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - viola.json"
+      },
+      {
+        "label": "Winter Is Coming",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - WinterIsComing-dark-blue-color-no-italics-theme.json"
+      },
+      {
+        "label": "The Best - Winter Is Coming",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Best Themes - WinterIsComing-dark-blue-color-theme.json"
+      }
+    ]
+  },
+  "license": "MIT",
+  "scripts": {
+    "verificar": "node scripts/verificar.mjs",
+    "empacotar": "npx --yes @vscode/vsce@3 package"
+  }
+}
